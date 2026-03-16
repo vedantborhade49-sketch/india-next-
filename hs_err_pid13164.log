@@ -1,0 +1,239 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 1048576 bytes. Error detail: AllocateHeap
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   This process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (allocation.cpp:44), pid=13164, tid=6664
+#
+# JRE version:  (21.0.6) (build )
+# Java VM: OpenJDK 64-Bit Server VM (21.0.6+-13368085-b895.109, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: 
+
+Host: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz, 8 cores, 7G,  Windows 11 , 64 bit Build 22621 (10.0.22621.5415)
+Time: Sun Aug 10 14:02:39 2025 India Standard Time elapsed time: 0.251268 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000020a3f7e71a0):  JavaThread "Unknown thread" [_thread_in_vm, id=6664, stack(0x000000c8c0700000,0x000000c8c0800000) (1024K)]
+
+Stack: [0x000000c8c0700000,0x000000c8c0800000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x6d0639]
+V  [jvm.dll+0x85eb03]
+V  [jvm.dll+0x86105e]
+V  [jvm.dll+0x861743]
+V  [jvm.dll+0x27e6e6]
+V  [jvm.dll+0xba6e7]
+V  [jvm.dll+0x3257c5]
+V  [jvm.dll+0x82650d]
+V  [jvm.dll+0x3bc158]
+V  [jvm.dll+0x80f7f8]
+V  [jvm.dll+0x45035e]
+V  [jvm.dll+0x451ac1]
+C  [jli.dll+0x52ab]
+C  [ucrtbase.dll+0x29333]
+C  [KERNEL32.DLL+0x1259d]
+C  [ntdll.dll+0x5af78]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x00007ff8bd961848, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+Total: 0
+
+Other Threads:
+
+=>0x0000020a3f7e71a0 (exited) JavaThread "Unknown thread"    [_thread_in_vm, id=6664, stack(0x000000c8c0700000,0x000000c8c0800000) (1024K)]
+Total: 1
+
+Threads with active compile tasks:
+Total: 0
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap address: 0x0000000000000000, size: 0 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+ CardTable entry size: 512
+ Card Set container configuration: InlinePtr #cards 5 size 8 Array Of Cards #cards 12 size 40 Howl #buckets 4 coarsen threshold 1843 Howl Bitmap #cards 512 size 80 coarsen threshold 460 Card regions per heap region 1 cards per card region 2048
+
+GC Heap History (0 events):
+No events
+
+Dll operation events (1 events):
+Event: 0.014 Loaded shared library D:\k scanner\as studio down2\jbr\bin\java.dll
+
+Deoptimization events (0 events):
+No events
+
+Classes loaded (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+ZGC Phase Switch (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Memory protections (0 events):
+No events
+
+Nmethod flushes (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff7288d0000 - 0x00007ff7288da000 	D:\k scanner\as studio down2\jbr\bin\java.EXE
+0x00007ff97c6f0000 - 0x00007ff97c907000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ff97b640000 - 0x00007ff97b704000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ff9797e0000 - 0x00007ff979bb2000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ff97a110000 - 0x00007ff97a221000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007ff96ee70000 - 0x00007ff96ee88000 	D:\k scanner\as studio down2\jbr\bin\jli.dll
+0x00007ff96fbc0000 - 0x00007ff96fbdb000 	D:\k scanner\as studio down2\jbr\bin\VCRUNTIME140.dll
+0x00007ff97b430000 - 0x00007ff97b5e1000 	C:\WINDOWS\System32\USER32.dll
+0x00007ff97a350000 - 0x00007ff97a376000 	C:\WINDOWS\System32\win32u.dll
+0x00007ff97b2f0000 - 0x00007ff97b319000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ff979bc0000 - 0x00007ff979ce3000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ff962a10000 - 0x00007ff962cab000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.22621.5547_none_27104afb73855772\COMCTL32.dll
+0x00007ff97a2b0000 - 0x00007ff97a34a000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ff97a3b0000 - 0x00007ff97a457000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ff97c500000 - 0x00007ff97c531000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007ff9745d0000 - 0x00007ff9745dc000 	D:\k scanner\as studio down2\jbr\bin\vcruntime140_1.dll
+0x00007ff93dc10000 - 0x00007ff93dc9d000 	D:\k scanner\as studio down2\jbr\bin\msvcp140.dll
+0x00007ff8bce20000 - 0x00007ff8bdaab000 	D:\k scanner\as studio down2\jbr\bin\server\jvm.dll
+0x00007ff97c540000 - 0x00007ff97c5f1000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ff97b160000 - 0x00007ff97b208000 	C:\WINDOWS\System32\sechost.dll
+0x00007ff97a0e0000 - 0x00007ff97a108000 	C:\WINDOWS\System32\bcrypt.dll
+0x00007ff97b9e0000 - 0x00007ff97baf4000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ff97b0e0000 - 0x00007ff97b151000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ff975100000 - 0x00007ff975134000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007ff975020000 - 0x00007ff97502a000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ff978630000 - 0x00007ff97867d000 	C:\WINDOWS\SYSTEM32\POWRPROF.dll
+0x00007ff978610000 - 0x00007ff978623000 	C:\WINDOWS\SYSTEM32\UMPDC.dll
+0x00007ff9788e0000 - 0x00007ff9788f8000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007ff971c50000 - 0x00007ff971c5a000 	D:\k scanner\as studio down2\jbr\bin\jimage.dll
+0x00007ff971270000 - 0x00007ff9714a3000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ff97ac30000 - 0x00007ff97afc3000 	C:\WINDOWS\System32\combase.dll
+0x00007ff97c3b0000 - 0x00007ff97c487000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ff966b40000 - 0x00007ff966b72000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ff979db0000 - 0x00007ff979e2b000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007ff96e520000 - 0x00007ff96e540000 	D:\k scanner\as studio down2\jbr\bin\java.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;D:\k scanner\as studio down2\jbr\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.22621.5547_none_27104afb73855772;D:\k scanner\as studio down2\jbr\bin\server
+
+VM Arguments:
+java_command: <unknown>
+java_class_path (initial): <not set>
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 2                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 8                                         {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 1048576                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 130023424                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 2067791872                                {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 1048576                                   {product} {ergonomic}
+   size_t MinHeapSize                              = 8388608                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5839372                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122909434                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122909434                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+   size_t SoftMaxHeapSize                          = 2067791872                             {manageable} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags foldmultilines=false
+ #1: stderr all=off uptime,level,tags foldmultilines=false
+
+Environment Variables:
+PATH=C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\intel64\compiler;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\MinGW\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Git\cmd;C:\Users\vedan\Downloads\flutter_windows_3.27.4-stable\flutter\bin;C:\Program Files\nodejs\;D:\mathwork2024\runtime\win64;D:\mathwork2024\bin;D:\star tracking\runtime\win64;D:\star tracking\bin;D:\matlab 2.0\runtime\win64;D:\matlab 2.0\bin;;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Users\vedan\AppData\Local\Programs\Python\Launcher\;C:\Users\vedan\AppData\Local\Microsoft\WindowsApps;C:\Users\vedan\AppData\Local\Programs\Microsoft VS Code\bin;C:\MinGW\bin;C:\Users\vedan\Downloads\flutter_windows_3.27.4-stable\flutter\bin;C:\Users\vedan\AppData\Roaming\npm;C:\Users\vedan\AppData\Local\GitHubDesktop\bin;D:\pycharm\PyCharm 2025.1.3.1\bin;;D:\elk (gs)\cursor\resources\app\bin;D:\users1\Downloads\flutter_windows_3.32.4-stable\flutter\bin\mingit\cmd;D:\users1\Downloads\flutter_windows_3.32.4-stable\flutter\bin\mingit\cmd
+USERNAME=vedan
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 140 Stepping 1, GenuineIntel
+TMP=C:\Users\vedan\AppData\Local\Temp
+TEMP=C:\Users\vedan\AppData\Local\Temp
+
+
+
+
+Periodic native trim disabled
+
+JNI global refs:
+JNI global refs: 0, weak refs: 0
+
+JNI global refs memory usage: 0, weak refs: 0
+
+Process memory usage:
+Resident Set Size: 10588K (0% of 8075444K total physical memory with 25856K free physical memory)
+
+OOME stack traces (most recent first):
+Classloader memory used:
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 11 , 64 bit Build 22621 (10.0.22621.5415)
+OS uptime: 3 days 17:18 hours
+Hyper-V role detected
+
+CPU: total 8 (initial active 8) (4 cores per cpu, 2 threads per core) family 6 model 140 stepping 1 microcode 0xb6, cx8, cmov, fxsr, ht, mmx, 3dnowpref, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, lzcnt, tsc, tscinvbit, avx, avx2, aes, erms, clmul, bmi1, bmi2, adx, avx512f, avx512dq, avx512cd, avx512bw, avx512vl, sha, fma, vzeroupper, avx512_vpopcntdq, avx512_vpclmulqdq, avx512_vaes, avx512_vnni, clflush, clflushopt, clwb, avx512_vbmi2, avx512_vbmi, hv, rdtscp, rdpid, fsrm, gfni, avx512_bitalg, f16c, cet_ibt, cet_ss, avx512_ifma
+Processor Information for the first 8 processors :
+  Max Mhz: 2419, Current Mhz: 2419, Mhz Limit: 2419
+
+Memory: 4k page, system-wide physical 7886M (25M free)
+TotalPageFile size 32462M (AvailPageFile size 24M)
+current process WorkingSet (physical memory assigned to process): 10M, peak: 10M
+current process commit charge ("private bytes"): 14M, peak: 15M
+
+vm_info: OpenJDK 64-Bit Server VM (21.0.6+-13368085-b895.109) for windows-amd64 JRE (21.0.6+-13368085-b895.109), built on 2025-04-16T17:01:31Z by "builder" with MS VC++ 16.10 / 16.11 (VS2019)
+
+END.
